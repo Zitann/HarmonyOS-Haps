@@ -47,7 +47,7 @@ categories:
       url: https://github.com/VOD-Studio/ArkClash
       link: https://github.com/VOD-Studio/ArkClash/releases
       desc: 基于 Mihomo 内核的鸿蒙代理客户端
-      time: 11-26
+      time: 11-28
     - name: Koma
       url: https://github.com/honjow/Koma
       link: https://github.com/honjow/Koma/releases
@@ -87,7 +87,7 @@ categories:
       url: https://github.com/dev4harmony/PiliPlus
       link: https://github.com/dev4harmony/PiliPlus/releases
       desc: BiliBili第三方客户端
-      time: 11-22
+      time: 11-29
     - name: NextN
       url: https://github.com/erosTeam/NextN
       link: https://github.com/erosTeam/NextN/releases
@@ -302,7 +302,7 @@ categories:
       url: https://github.com/dev4harmony/PiliNara
       link: https://github.com/dev4harmony/PiliNara/releases
       desc: 基于 PiliPlus 魔改的 B 站第三方客户端鸿蒙版
-      time: 11-22
+      time: 11-29
     - name: 海阅
       url: https://github.com/LZZLHY/hlib
       link: https://github.com/LZZLHY/hlib/releases
@@ -448,7 +448,7 @@ categories:
       url: https://github.com/nimmi114514/PicaComic_ohos
       link: https://github.com/nimmi114514/PicaComic_ohos/releases
       desc: 一款使用 Flutter 构建的多源漫画应用
-      time: 11-18
+      time: 11-29
     - name: 开源阅读
       url: https://github.com/mgz0227/legado-Harmony
       link: https://github.com/mgz0227/legado-Harmony/releases
@@ -498,7 +498,7 @@ categories:
       url: https://github.com/dgh1818/immich_ohos
       link: https://github.com/dgh1818/immich_ohos/releases
       desc: 一款连接 Immich 私人照片和视频备份服务器的鸿蒙客户端，用于在鸿蒙设备上浏览和管理个人媒体库
-      time: 11-10
+      time: 11-29
     - name: Ohentai
       url: https://github.com/Ibukitofu/Ohentai
       link: https://github.com/Ibukitofu/Ohentai/releases
@@ -629,7 +629,7 @@ categories:
       url: https://github.com/jiegec/Termony
       link: https://github.com/jiegec/Termony/releases
       desc: 一款为鸿蒙操作系统提供的终端模拟器，允许用户运行常见的Linux命令和程序
-      time: 07-07
+      time: 11-29
     - name: OHBittorrent
       url: https://github.com/HanversionOvO/OHBittorrent
       link: https://github.com/HanversionOvO/OHBittorrent/releases
