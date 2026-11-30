@@ -7,7 +7,7 @@ categories:
       url: https://github.com/wuqiangroy/view-public
       link: https://github.com/wuqiangroy/view-public/releases
       desc: 鸿蒙第三方微博客户端
-      time: 11-21
+      time: 11-29
     - name: BiliMusic
       url: https://github.com/chai2shi-spec/BiliMusic
       link: https://github.com/chai2shi-spec/BiliMusic/releases
@@ -17,7 +17,7 @@ categories:
       url: https://github.com/chai2shi-spec/pilink
       link: https://github.com/chai2shi-spec/pilink/releases
       desc: 鸿蒙 B 站第三方视频播放器
-      time: 11-28
+      time: 11-30
     - name: NoyACG
       url: https://github.com/Oearawa/NoyACG
       link: https://github.com/Oearawa/NoyACG/releases
@@ -52,7 +52,7 @@ categories:
       url: https://github.com/honjow/Koma
       link: https://github.com/honjow/Koma/releases
       desc: 鸿蒙原生多源漫画书架与阅读器
-      time: 11-27
+      time: 11-30
     - name: LibreTV
       url: https://github.com/panhaichen-creator/LibreTV-for-HarmonyOS
       link: https://github.com/panhaichen-creator/LibreTV-for-HarmonyOS/releases
@@ -272,7 +272,7 @@ categories:
       url: https://github.com/haohaoai0/HarmonyX
       link: https://github.com/haohaoai0/HarmonyX/releases
       desc: 面向 HarmonyOS 的原生 X 客户端
-      time: 11-19
+      time: 11-30
     - name: 鸿米家
       url: https://github.com/MrCashmere/miha_hm
       link: https://github.com/MrCashmere/miha_hm/releases
@@ -302,7 +302,7 @@ categories:
       url: https://github.com/dev4harmony/PiliNara
       link: https://github.com/dev4harmony/PiliNara/releases
       desc: 基于 PiliPlus 魔改的 B 站第三方客户端鸿蒙版
-      time: 11-29
+      time: 11-30
     - name: 海阅
       url: https://github.com/LZZLHY/hlib
       link: https://github.com/LZZLHY/hlib/releases
@@ -383,7 +383,7 @@ categories:
       url: https://github.com/Torotar/Pinmony
       link: https://github.com/Torotar/Pinmony/releases
       desc: 鸿蒙原生 Pinterest 客户端，支持浏览、搜索与互动
-      time: 11-22
+      time: 11-30
     - name: Chromium Desktop
       url: https://github.com/nimmi114514/chromium-desktop-ohos
       link: https://github.com/nimmi114514/chromium-desktop-ohos/releases
@@ -428,12 +428,12 @@ categories:
       url: https://github.com/Chevey339/kelivo
       link: https://github.com/Chevey339/kelivo/releases
       desc: 一个Flutter LLM聊天客户端，支持Android、iOS和Harmony Next
-      time: 11-22
+      time: 11-30
     - name: Petrelgram
       url: https://github.com/miramira8295/Petrelgram
       link: https://github.com/miramira8295/Petrelgram/releases
       desc: 第三方✈鸿蒙版，基于 TDLib 的 Telegram 客户端，支持多账号与音视频通话
-      time: 11-27
+      time: 11-30
     - name: NekoBox
       url: https://github.com/xiaoli8571/NekoBox4Harmony
       link: https://github.com/xiaoli8571/NekoBox4Harmony/releases
