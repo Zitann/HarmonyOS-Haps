@@ -27,17 +27,17 @@ categories:
       url: https://github.com/Oearawa/PiliPro
       link: https://github.com/Oearawa/PiliPro/releases
       desc: 基于 PiliPlus 的鸿蒙 B 站客户端
-      time: 12-03
+      time: 12-06
     - name: TikToh
       url: https://github.com/DUDUXXR2/tiktoh
       link: https://github.com/DUDUXXR2/tiktoh/releases
       desc: 鸿蒙短视频客户端，支持 TikTok 与抖音浏览
-      time: 12-01
+      time: 12-06
     - name: Qwitter
       url: https://github.com/llnode/hmos-qwitter
       link: https://github.com/llnode/hmos-qwitter/releases
       desc: 鸿蒙版 X 客户端，支持时间线、通知与聊天
-      time: 12-05
+      time: 12-06
     - name: VenHM
       url: https://github.com/CangShui/VenHM
       link: https://github.com/CangShui/VenHM/releases
@@ -127,7 +127,7 @@ categories:
       url: https://github.com/Ember5843/YourPipe
       link: https://github.com/Ember5843/YourPipe/releases
       desc: 基于NewPipe Extractor的鸿蒙YouTube客户端
-      time: 11-26
+      time: 12-06
     - name: AniCh
       url: https://github.com/Sle2p/AniCh
       link: https://github.com/Sle2p/AniCh/releases
@@ -413,7 +413,7 @@ categories:
       url: https://github.com/fe-spark/EcoHub-for-OHOS
       link: https://github.com/fe-spark/EcoHub-for-OHOS/releases
       desc: 自托管影视聚合服务 EcoHub 的鸿蒙客户端，连接自建服务观看影视
-      time: 11-27
+      time: 12-05
     - name: Homowarden
       url: https://github.com/DreamistW/Homowarden
       link: https://github.com/DreamistW/Homowarden/releases
@@ -603,7 +603,7 @@ categories:
       url: https://github.com/wtronfi/FreshRSS-Harmony
       link: https://github.com/wtronfi/FreshRSS-Harmony/releases
       desc: 自托管 FreshRSS 鸿蒙客户端，支持离线阅读
-      time: 11-15
+      time: 12-06
   鸿蒙电脑:
     - name: USBArc
       url: https://github.com/RockyMtnWolf/USBArc
