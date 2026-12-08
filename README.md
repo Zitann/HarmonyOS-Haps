@@ -13,6 +13,16 @@
 
 </p>
 
+> [!IMPORTANT]
+> **本仓库已停止维护**
+>
+> 因时间与精力有限，加之社区已出现更便捷的鸿蒙应用查找、下载与安装工具，本仓库即日起不再更新。已有应用列表将予以保留，供查阅参考。
+>
+> - 在网页上搜索和下载应用：[HarmonyOS HAP 资源站（HAP Store）](https://sydxky.cn/)
+> - 在鸿蒙设备上发现应用、下载并签名安装：[轻启·安装器 v0.4.70（QSStore）](https://github.com/thx853068675-dev/QSStore/releases/tag/v0.4.70)
+>
+> 感谢大家一直以来的分享与支持。
+
 <!-- 订阅通知 -->
 
 > ## 🔔 订阅更新通知
@@ -32,7 +42,7 @@
 - [一次开发，多端部署](#一次开发，多端部署)
 - [鸿蒙手机/平板](#鸿蒙手机/平板)
 - [鸿蒙电脑](#鸿蒙电脑)
-- [反馈](#反馈)
+
 - [许可](#许可)
 - [鸣谢(按ASCII排序)](#鸣谢按ascii排序)
 - [Star History](#star-history)
@@ -209,10 +219,6 @@
 | [aria2](https://github.com/SwimmingTiger/aria2-ohos) | 一个能在鸿蒙PC上通过命令行使用的Aria2下载工具 | [Link](https://github.com/SwimmingTiger/aria2-ohos/releases) | 01-20 |
 | [Harmonix](https://github.com/hackeris/Harmonix) | 在鸿蒙PC上运行多种架构Linux程序的终端 | [Link](https://github.com/hackeris/Harmonix/releases) | 2025-08-30 |
 | [鸿蒙调试助手（HDA）](https://gitcode.com/autoend/hdassistant) | 鸿蒙电脑设备调试工具，支持应用管理与日志查看 | [Link](https://gitcode.com/autoend/hdassistant/blob/main/README.md) | 无release |
-
-### 反馈
-
-如果您在使用过程中遇到无法使用的HAP安装包，或者发现有其他有用的HAP安装包，欢迎在issue中进行说明。我们将尽快处理您的反馈，确保资源的有效性和更新。同时，我们非常感谢您的贡献，帮助我们不断改进和丰富本仓库的内容。
 
 ### 许可
 

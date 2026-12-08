@@ -107,9 +107,9 @@ def generate() -> str:
     with open(README, "r", encoding="utf-8") as f:
         content = f.read()
 
-    # 三个分类区：从 "### 一次开发，多端部署" 到 "### 反馈" 之前
+    # 三个分类区：从 "### 一次开发，多端部署" 到 "### 许可" 之前
     start_marker = f"### {CATEGORIES[0]}"
-    end_marker = "### 反馈"
+    end_marker = "### 许可"
     start = content.find(start_marker)
     end = content.find(end_marker)
     if start == -1 or end == -1 or end <= start:
