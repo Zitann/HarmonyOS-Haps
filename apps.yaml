@@ -368,6 +368,16 @@ categories:
       link: https://github.com/fhf2022/lvlian-view-hm/releases
       desc: 绿联 NAS 鸿蒙文件管理器，支持图片浏览与文件传输
       time: 11-25
+    - name: 格异录
+      url: https://github.com/Suixin04/Anomicon
+      link: https://github.com/Suixin04/Anomicon/releases
+      desc: SCP 中文档案阅读与三维探索。
+      time: 11-25
+    - name: 洋葱笔记
+      url: https://github.com/lindos-ohdev/onionnote
+      link: https://github.com/lindos-ohdev/onionnote/releases
+      desc: 支持双链的本地 Markdown 知识库。
+      time: 12-07
   鸿蒙手机/平板:
     - name: DS-Bot-HarmonyOS
       url: https://github.com/DingXiaoWu0512/DS-Bot-HarmonyOS
@@ -604,6 +614,16 @@ categories:
       link: https://github.com/wtronfi/FreshRSS-Harmony/releases
       desc: 自托管 FreshRSS 鸿蒙客户端，支持离线阅读
       time: 12-07
+    - name: OneDM
+      url: https://github.com/zuoshuo3/onedm-harmonyos
+      link: https://github.com/zuoshuo3/onedm-harmonyos/releases
+      desc: 支持多线程和 HLS 的原生下载管理器。
+      time: 12-03
+    - name: 小米手环密钥提取器
+      url: https://github.com/QFBMY/MIbandkey-HMOS-Lite
+      link: https://github.com/QFBMY/MIbandkey-HMOS-Lite/releases
+      desc: 离线解析小米运动健康日志中的设备密钥。
+      time: 12-04
   鸿蒙电脑:
     - name: USBArc
       url: https://github.com/RockyMtnWolf/USBArc
@@ -655,3 +675,8 @@ categories:
       link: https://gitcode.com/handwer/HarmonyBrewLibrary/releases
       desc: 鸿蒙电脑 Homebrew 软件包浏览与搜索工具
       time: 10-09
+    - name: KuroCat
+      url: https://github.com/544138272/kurocatforharmonyos
+      link: https://github.com/544138272/kurocatforharmonyos/releases
+      desc: 跟随键盘和鼠标互动的桌面猫咪。
+      time: 11-30
