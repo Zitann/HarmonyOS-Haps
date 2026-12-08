@@ -624,6 +624,11 @@ categories:
       link: https://github.com/QFBMY/MIbandkey-HMOS-Lite/releases
       desc: 离线解析小米运动健康日志中的设备密钥。
       time: 12-04
+    - name: OHOS 输入法
+      url: https://gitcode.com/fbfb/openharmony_inputmethod
+      link: https://gitcode.com/fbfb/openharmony_inputmethod/releases
+      desc: 支持全拼、双拼和九键的离线拼音输入法。
+      time: 11-27
   鸿蒙电脑:
     - name: USBArc
       url: https://github.com/RockyMtnWolf/USBArc

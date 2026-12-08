@@ -155,6 +155,7 @@
 | [OneDM](https://github.com/zuoshuo3/onedm-harmonyos) | 支持多线程和 HLS 的原生下载管理器。 | [Link](https://github.com/zuoshuo3/onedm-harmonyos/releases) | 12-03 |
 | [Pica Comic](https://github.com/nimmi114514/PicaComic_ohos) | 一款使用 Flutter 构建的多源漫画应用 | [Link](https://github.com/nimmi114514/PicaComic_ohos/releases) | 11-29 |
 | [immich](https://github.com/dgh1818/immich_ohos) | 一款连接 Immich 私人照片和视频备份服务器的鸿蒙客户端，用于在鸿蒙设备上浏览和管理个人媒体库 | [Link](https://github.com/dgh1818/immich_ohos/releases) | 11-29 |
+| [OHOS 输入法](https://gitcode.com/fbfb/openharmony_inputmethod) | 支持全拼、双拼和九键的离线拼音输入法。 | [Link](https://gitcode.com/fbfb/openharmony_inputmethod/releases) | 11-27 |
 | [Karing](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap) | 基于Karing/sing-box的鸿蒙代理工具，支持订阅与多协议 | [Link](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases) | 11-26 |
 | [DS-Bot-HarmonyOS](https://github.com/DingXiaoWu0512/DS-Bot-HarmonyOS) | 鸿蒙原生 DS Bot 对话客户端 | [Link](https://github.com/DingXiaoWu0512/DS-Bot-HarmonyOS/releases) | 11-24 |
 | [NipaPlay](https://github.com/AimesSoft/NipaPlay-Reload) | 二次元媒体管理器，支持弹幕播放与媒体库集成 | [Link](https://github.com/AimesSoft/NipaPlay-Reload/releases) | 11-20 |
