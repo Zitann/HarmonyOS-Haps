@@ -47,12 +47,12 @@ categories:
       url: https://github.com/VOD-Studio/ArkClash
       link: https://github.com/VOD-Studio/ArkClash/releases
       desc: 基于 Mihomo 内核的鸿蒙代理客户端
-      time: 12-04
+      time: 12-09
     - name: Koma
       url: https://github.com/honjow/Koma
       link: https://github.com/honjow/Koma/releases
       desc: 鸿蒙原生多源漫画书架与阅读器
-      time: 12-06
+      time: 12-09
     - name: LibreTV
       url: https://github.com/panhaichen-creator/LibreTV-for-HarmonyOS
       link: https://github.com/panhaichen-creator/LibreTV-for-HarmonyOS/releases
@@ -157,7 +157,7 @@ categories:
       url: https://github.com/YuanChu-Tec/JMComic-HarmonyOS
       link: https://github.com/YuanChu-Tec/JMComic-HarmonyOS/releases
       desc: 漫画阅读工具（作者：YuanChu-Tec）
-      time: 11-23
+      time: 12-09
     - name: Wpixelgram
       url: https://github.com/1055235342/Wpixelgram-for-HarmonyOS
       link: https://github.com/1055235342/Wpixelgram-for-HarmonyOS/releases
@@ -403,12 +403,12 @@ categories:
       url: https://github.com/JuckyLee668/v2rayH
       link: https://github.com/JuckyLee668/v2rayH/releases
       desc: 鸿蒙原生代理客户端，支持 Xray 与 Mihomo 内核
-      time: 11-14
+      time: 12-09
     - name: Nexus
       url: https://github.com/xiaoli8571/Nexus-VPN-HarmonyOS
       link: https://github.com/xiaoli8571/Nexus-VPN-HarmonyOS/releases
       desc: 鸿蒙原生代理客户端，Mihomo 内核进程内嵌 TUN
-      time: 12-08
+      time: 12-09
     - name: 聚映
       url: https://github.com/yabi-zzh/livify-ohos
       link: https://github.com/yabi-zzh/livify-ohos/releases
@@ -428,7 +428,7 @@ categories:
       url: https://github.com/DreamistW/Homowarden
       link: https://github.com/DreamistW/Homowarden/releases
       desc: 鸿蒙版Bitwarden密码管理器，支持自托管服务器
-      time: 11-16
+      time: 12-09
     - name: NextE
       url: https://github.com/erosTeam/NextE
       link: https://github.com/erosTeam/NextE/releases
@@ -613,12 +613,12 @@ categories:
       url: https://github.com/wtronfi/FreshRSS-Harmony
       link: https://github.com/wtronfi/FreshRSS-Harmony/releases
       desc: 自托管 FreshRSS 鸿蒙客户端，支持离线阅读
-      time: 12-07
+      time: 12-09
     - name: OneDM
       url: https://github.com/zuoshuo3/onedm-harmonyos
       link: https://github.com/zuoshuo3/onedm-harmonyos/releases
       desc: 支持多线程和 HLS 的原生下载管理器。
-      time: 12-03
+      time: 12-09
     - name: 小米手环密钥提取器
       url: https://github.com/QFBMY/MIbandkey-HMOS-Lite
       link: https://github.com/QFBMY/MIbandkey-HMOS-Lite/releases
