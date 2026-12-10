@@ -12,12 +12,12 @@ categories:
       url: https://github.com/chai2shi-spec/BiliMusic
       link: https://github.com/chai2shi-spec/BiliMusic/releases
       desc: 鸿蒙 B 站第三方音乐播放器
-      time: 12-02
+      time: 12-09
     - name: Pilink
       url: https://github.com/chai2shi-spec/pilink
       link: https://github.com/chai2shi-spec/pilink/releases
       desc: 鸿蒙 B 站第三方视频播放器
-      time: 12-08
+      time: 12-09
     - name: NoyACG
       url: https://github.com/Oearawa/NoyACG
       link: https://github.com/Oearawa/NoyACG/releases
@@ -37,7 +37,7 @@ categories:
       url: https://github.com/llnode/hmos-qwitter
       link: https://github.com/llnode/hmos-qwitter/releases
       desc: 鸿蒙版 X 客户端，支持时间线、通知与聊天
-      time: 12-06
+      time: 12-10
     - name: VenHM
       url: https://github.com/CangShui/VenHM
       link: https://github.com/CangShui/VenHM/releases
@@ -72,7 +72,7 @@ categories:
       url: https://github.com/apap6628114/lnga_harmony
       link: https://github.com/apap6628114/lnga_harmony/releases
       desc: NGA玩家社区鸿蒙原生客户端，支持板块浏览、帖子阅读、发帖回复与私信聊天
-      time: 11-08
+      time: 12-09
     - name: MindustryArk
       url: https://github.com/haohandc/MindustryArk
       link: https://github.com/haohandc/MindustryArk/releases
@@ -112,7 +112,7 @@ categories:
       url: https://github.com/cnctem/PiliPlusX
       link: https://github.com/cnctem/PiliPlusX/releases
       desc: 基于Flutter开发的B站第三方客户端
-      time: 10-04
+      time: 12-10
     - name: FlClash
       url: https://github.com/tljk/FlClash-ohos
       link: https://github.com/tljk/FlClash-ohos/releases
@@ -423,17 +423,17 @@ categories:
       url: https://github.com/fe-spark/EcoHub-for-OHOS
       link: https://github.com/fe-spark/EcoHub-for-OHOS/releases
       desc: 自托管影视聚合服务 EcoHub 的鸿蒙客户端，连接自建服务观看影视
-      time: 12-08
+      time: 12-10
     - name: Homowarden
       url: https://github.com/DreamistW/Homowarden
       link: https://github.com/DreamistW/Homowarden/releases
       desc: 鸿蒙版Bitwarden密码管理器，支持自托管服务器
-      time: 12-09
+      time: 12-10
     - name: NextE
       url: https://github.com/erosTeam/NextE
       link: https://github.com/erosTeam/NextE/releases
       desc: 鸿蒙原生E-Hentai/ExHentai客户端，支持画廊浏览与下载
-      time: 12-03
+      time: 12-10
     - name: Kelivo
       url: https://github.com/Chevey339/kelivo
       link: https://github.com/Chevey339/kelivo/releases
@@ -443,7 +443,7 @@ categories:
       url: https://github.com/miramira8295/Petrelgram
       link: https://github.com/miramira8295/Petrelgram/releases
       desc: 第三方✈鸿蒙版，基于 TDLib 的 Telegram 客户端，支持多账号与音视频通话
-      time: 12-05
+      time: 12-10
     - name: NekoBox
       url: https://github.com/xiaoli8571/NekoBox4Harmony
       link: https://github.com/xiaoli8571/NekoBox4Harmony/releases
@@ -483,7 +483,7 @@ categories:
       url: https://github.com/LambdaYH/ScrcpyForHarmonyOS
       link: https://github.com/LambdaYH/ScrcpyForHarmonyOS/releases
       desc: 鸿蒙scrcpy客户端，无线连接远程控制Android设备
-      time: 11-05
+      time: 12-10
     - name: Hey
       url: https://github.com/popsiclelmlm/Hey
       link: https://github.com/xiaoli8571/Hey/releases
@@ -603,7 +603,7 @@ categories:
       url: https://github.com/AimesSoft/NipaPlay-Reload
       link: https://github.com/AimesSoft/NipaPlay-Reload/releases
       desc: 二次元媒体管理器，支持弹幕播放与媒体库集成
-      time: 11-20
+      time: 12-10
     - name: 阅韵心读
       url: https://github.com/liluolinder/selineRead
       link: https://github.com/liluolinder/selineRead/releases
@@ -613,12 +613,12 @@ categories:
       url: https://github.com/wtronfi/FreshRSS-Harmony
       link: https://github.com/wtronfi/FreshRSS-Harmony/releases
       desc: 自托管 FreshRSS 鸿蒙客户端，支持离线阅读
-      time: 12-09
+      time: 12-10
     - name: OneDM
       url: https://github.com/zuoshuo3/onedm-harmonyos
       link: https://github.com/zuoshuo3/onedm-harmonyos/releases
       desc: 支持多线程和 HLS 的原生下载管理器。
-      time: 12-09
+      time: 12-10
     - name: 小米手环密钥提取器
       url: https://github.com/QFBMY/MIbandkey-HMOS-Lite
       link: https://github.com/QFBMY/MIbandkey-HMOS-Lite/releases
