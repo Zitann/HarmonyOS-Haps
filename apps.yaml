@@ -7,7 +7,7 @@ categories:
       url: https://github.com/wuqiangroy/view-public
       link: https://github.com/wuqiangroy/view-public/releases
       desc: 鸿蒙第三方微博客户端
-      time: 12-04
+      time: 12-11
     - name: BiliMusic
       url: https://github.com/chai2shi-spec/BiliMusic
       link: https://github.com/chai2shi-spec/BiliMusic/releases
@@ -17,7 +17,7 @@ categories:
       url: https://github.com/chai2shi-spec/pilink
       link: https://github.com/chai2shi-spec/pilink/releases
       desc: 鸿蒙 B 站第三方视频播放器
-      time: 12-09
+      time: 12-11
     - name: NoyACG
       url: https://github.com/Oearawa/NoyACG
       link: https://github.com/Oearawa/NoyACG/releases
@@ -32,12 +32,12 @@ categories:
       url: https://github.com/DUDUXXR2/tiktoh
       link: https://github.com/DUDUXXR2/tiktoh/releases
       desc: 鸿蒙短视频客户端，支持 TikTok 与抖音浏览
-      time: 12-07
+      time: 12-11
     - name: Qwitter
       url: https://github.com/llnode/hmos-qwitter
       link: https://github.com/llnode/hmos-qwitter/releases
       desc: 鸿蒙版 X 客户端，支持时间线、通知与聊天
-      time: 12-10
+      time: 12-11
     - name: VenHM
       url: https://github.com/CangShui/VenHM
       link: https://github.com/CangShui/VenHM/releases
@@ -47,12 +47,12 @@ categories:
       url: https://github.com/VOD-Studio/ArkClash
       link: https://github.com/VOD-Studio/ArkClash/releases
       desc: 基于 Mihomo 内核的鸿蒙代理客户端
-      time: 12-09
+      time: 12-11
     - name: Koma
       url: https://github.com/honjow/Koma
       link: https://github.com/honjow/Koma/releases
       desc: 鸿蒙原生多源漫画书架与阅读器
-      time: 12-09
+      time: 12-11
     - name: LibreTV
       url: https://github.com/panhaichen-creator/LibreTV-for-HarmonyOS
       link: https://github.com/panhaichen-creator/LibreTV-for-HarmonyOS/releases
@@ -82,7 +82,7 @@ categories:
       url: https://github.com/awaLiny2333/LinysBrowser_NEXT
       link: https://github.com/awaLiny2333/LinysBrowser_NEXT/releases
       desc: 一款为鸿蒙NEXT开发的、轻量化的网页浏览器
-      time: 12-07
+      time: 12-11
     - name: PiliPlus
       url: https://github.com/dev4harmony/PiliPlus
       link: https://github.com/dev4harmony/PiliPlus/releases
@@ -377,7 +377,7 @@ categories:
       url: https://github.com/lindos-ohdev/onionnote
       link: https://github.com/lindos-ohdev/onionnote/releases
       desc: 支持双链的本地 Markdown 知识库。
-      time: 12-07
+      time: 12-11
   鸿蒙手机/平板:
     - name: DS-Bot-HarmonyOS
       url: https://github.com/DingXiaoWu0512/DS-Bot-HarmonyOS
@@ -423,7 +423,7 @@ categories:
       url: https://github.com/fe-spark/EcoHub-for-OHOS
       link: https://github.com/fe-spark/EcoHub-for-OHOS/releases
       desc: 自托管影视聚合服务 EcoHub 的鸿蒙客户端，连接自建服务观看影视
-      time: 12-10
+      time: 12-11
     - name: Homowarden
       url: https://github.com/DreamistW/Homowarden
       link: https://github.com/DreamistW/Homowarden/releases
@@ -613,12 +613,12 @@ categories:
       url: https://github.com/wtronfi/FreshRSS-Harmony
       link: https://github.com/wtronfi/FreshRSS-Harmony/releases
       desc: 自托管 FreshRSS 鸿蒙客户端，支持离线阅读
-      time: 12-10
+      time: 12-11
     - name: OneDM
       url: https://github.com/zuoshuo3/onedm-harmonyos
       link: https://github.com/zuoshuo3/onedm-harmonyos/releases
       desc: 支持多线程和 HLS 的原生下载管理器。
-      time: 12-10
+      time: 12-11
     - name: 小米手环密钥提取器
       url: https://github.com/QFBMY/MIbandkey-HMOS-Lite
       link: https://github.com/QFBMY/MIbandkey-HMOS-Lite/releases
@@ -644,7 +644,7 @@ categories:
       url: https://github.com/servo/servo
       link: https://github.com/servo/servo/releases
       desc: Servo 是一个用 Rust 语言编写的浏览器内核的浏览器
-      time: 11-09
+      time: 12-11
     - name: VLC播放器
       url: https://github.com/Aloereed/vlc-qt6-ohos
       link: https://github.com/Aloereed/vlc-qt6-ohos/releases
