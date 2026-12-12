@@ -17,7 +17,7 @@ categories:
       url: https://github.com/chai2shi-spec/pilink
       link: https://github.com/chai2shi-spec/pilink/releases
       desc: 鸿蒙 B 站第三方视频播放器
-      time: 12-11
+      time: 12-12
     - name: NoyACG
       url: https://github.com/Oearawa/NoyACG
       link: https://github.com/Oearawa/NoyACG/releases
@@ -37,7 +37,7 @@ categories:
       url: https://github.com/llnode/hmos-qwitter
       link: https://github.com/llnode/hmos-qwitter/releases
       desc: 鸿蒙版 X 客户端，支持时间线、通知与聊天
-      time: 12-11
+      time: 12-12
     - name: VenHM
       url: https://github.com/CangShui/VenHM
       link: https://github.com/CangShui/VenHM/releases
@@ -117,7 +117,7 @@ categories:
       url: https://github.com/tljk/FlClash-ohos
       link: https://github.com/tljk/FlClash-ohos/releases
       desc: 基于ClashMeta的多平台代理客户端
-      time: 11-20
+      time: 12-12
     - name: Kazumi
       url: https://github.com/ErBWs/Kazumi
       link: https://github.com/ErBWs/Kazumi/releases
@@ -377,7 +377,7 @@ categories:
       url: https://github.com/lindos-ohdev/onionnote
       link: https://github.com/lindos-ohdev/onionnote/releases
       desc: 支持双链的本地 Markdown 知识库。
-      time: 12-11
+      time: 12-12
   鸿蒙手机/平板:
     - name: DS-Bot-HarmonyOS
       url: https://github.com/DingXiaoWu0512/DS-Bot-HarmonyOS
@@ -618,7 +618,7 @@ categories:
       url: https://github.com/zuoshuo3/onedm-harmonyos
       link: https://github.com/zuoshuo3/onedm-harmonyos/releases
       desc: 支持多线程和 HLS 的原生下载管理器。
-      time: 12-11
+      time: 12-12
     - name: 小米手环密钥提取器
       url: https://github.com/QFBMY/MIbandkey-HMOS-Lite
       link: https://github.com/QFBMY/MIbandkey-HMOS-Lite/releases
