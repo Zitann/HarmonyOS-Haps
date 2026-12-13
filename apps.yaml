@@ -37,7 +37,7 @@ categories:
       url: https://github.com/llnode/hmos-qwitter
       link: https://github.com/llnode/hmos-qwitter/releases
       desc: 鸿蒙版 X 客户端，支持时间线、通知与聊天
-      time: 12-12
+      time: 12-13
     - name: VenHM
       url: https://github.com/CangShui/VenHM
       link: https://github.com/CangShui/VenHM/releases
@@ -52,7 +52,7 @@ categories:
       url: https://github.com/honjow/Koma
       link: https://github.com/honjow/Koma/releases
       desc: 鸿蒙原生多源漫画书架与阅读器
-      time: 12-11
+      time: 12-13
     - name: LibreTV
       url: https://github.com/panhaichen-creator/LibreTV-for-HarmonyOS
       link: https://github.com/panhaichen-creator/LibreTV-for-HarmonyOS/releases
@@ -142,7 +142,7 @@ categories:
       url: https://github.com/wly5556/S1-Orange
       link: https://github.com/wly5556/S1-Orange/releases
       desc: 一款专为鸿蒙Next平台开发的 stage1st.com 论坛移动客户端
-      time: 12-05
+      time: 12-13
     - name: Phira
       url: https://github.com/TeamFlos/phira
       link: https://github.com/TeamFlos/phira/releases
@@ -177,7 +177,7 @@ categories:
       url: https://github.com/Tlntin/home-cloud-shield
       link: https://github.com/Tlntin/home-cloud-shield/releases
       desc: 鸿蒙本地DNS过滤应用，支持AdGuard风格规则拦截广告
-      time: 11-28
+      time: 12-13
     - name: OHsidian
       url: https://github.com/HanversionOvO/OHSidian
       link: https://github.com/HanversionOvO/OHSidian/releases
@@ -302,7 +302,7 @@ categories:
       url: https://github.com/dev4harmony/PiliNara
       link: https://github.com/dev4harmony/PiliNara/releases
       desc: 基于 PiliPlus 魔改的 B 站第三方客户端鸿蒙版
-      time: 11-30
+      time: 12-13
     - name: 海阅
       url: https://github.com/LZZLHY/hlib
       link: https://github.com/LZZLHY/hlib/releases
@@ -398,7 +398,7 @@ categories:
       url: https://github.com/nimmi114514/chromium-desktop-ohos
       link: https://github.com/nimmi114514/chromium-desktop-ohos/releases
       desc: 鸿蒙平板与电脑上的 Chromium 桌面浏览器
-      time: 12-07
+      time: 12-13
     - name: v2rayH
       url: https://github.com/JuckyLee668/v2rayH
       link: https://github.com/JuckyLee668/v2rayH/releases
@@ -503,7 +503,7 @@ categories:
       url: https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap
       link: https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap/releases
       desc: 基于Karing/sing-box的鸿蒙代理工具，支持订阅与多协议
-      time: 11-26
+      time: 12-13
     - name: immich
       url: https://github.com/dgh1818/immich_ohos
       link: https://github.com/dgh1818/immich_ohos/releases
@@ -618,7 +618,7 @@ categories:
       url: https://github.com/zuoshuo3/onedm-harmonyos
       link: https://github.com/zuoshuo3/onedm-harmonyos/releases
       desc: 支持多线程和 HLS 的原生下载管理器。
-      time: 12-12
+      time: 12-13
     - name: 小米手环密钥提取器
       url: https://github.com/QFBMY/MIbandkey-HMOS-Lite
       link: https://github.com/QFBMY/MIbandkey-HMOS-Lite/releases
@@ -654,7 +654,7 @@ categories:
       url: https://github.com/jiegec/Termony
       link: https://github.com/jiegec/Termony/releases
       desc: 一款为鸿蒙操作系统提供的终端模拟器，允许用户运行常见的Linux命令和程序
-      time: 11-29
+      time: 12-13
     - name: OHBittorrent
       url: https://github.com/HanversionOvO/OHBittorrent
       link: https://github.com/HanversionOvO/OHBittorrent/releases
