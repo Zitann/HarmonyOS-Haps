@@ -7,7 +7,7 @@ categories:
       url: https://github.com/wuqiangroy/view-public
       link: https://github.com/wuqiangroy/view-public/releases
       desc: 鸿蒙第三方微博客户端
-      time: 12-11
+      time: 12-17
     - name: BiliMusic
       url: https://github.com/chai2shi-spec/BiliMusic
       link: https://github.com/chai2shi-spec/BiliMusic/releases
@@ -32,12 +32,12 @@ categories:
       url: https://github.com/DUDUXXR2/tiktoh
       link: https://github.com/DUDUXXR2/tiktoh/releases
       desc: 鸿蒙短视频客户端，支持 TikTok 与抖音浏览
-      time: 12-16
+      time: 12-18
     - name: Qwitter
       url: https://github.com/llnode/hmos-qwitter
       link: https://github.com/llnode/hmos-qwitter/releases
       desc: 鸿蒙版 X 客户端，支持时间线、通知与聊天
-      time: 12-17
+      time: 12-18
     - name: VenHM
       url: https://github.com/CangShui/VenHM
       link: https://github.com/CangShui/VenHM/releases
@@ -52,7 +52,7 @@ categories:
       url: https://github.com/honjow/Koma
       link: https://github.com/honjow/Koma/releases
       desc: 鸿蒙原生多源漫画书架与阅读器
-      time: 12-17
+      time: 12-18
     - name: LibreTV
       url: https://github.com/panhaichen-creator/LibreTV-for-HarmonyOS
       link: https://github.com/panhaichen-creator/LibreTV-for-HarmonyOS/releases
@@ -398,7 +398,7 @@ categories:
       url: https://github.com/nimmi114514/chromium-desktop-ohos
       link: https://github.com/nimmi114514/chromium-desktop-ohos/releases
       desc: 鸿蒙平板与电脑上的 Chromium 桌面浏览器
-      time: 12-16
+      time: 12-18
     - name: v2rayH
       url: https://github.com/JuckyLee668/v2rayH
       link: https://github.com/JuckyLee668/v2rayH/releases
@@ -613,7 +613,7 @@ categories:
       url: https://github.com/wtronfi/FreshRSS-Harmony
       link: https://github.com/wtronfi/FreshRSS-Harmony/releases
       desc: 自托管 FreshRSS 鸿蒙客户端，支持离线阅读
-      time: 12-11
+      time: 12-17
     - name: OneDM
       url: https://github.com/zuoshuo3/onedm-harmonyos
       link: https://github.com/zuoshuo3/onedm-harmonyos/releases
