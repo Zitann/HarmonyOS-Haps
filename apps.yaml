@@ -47,12 +47,12 @@ categories:
       url: https://github.com/VOD-Studio/ArkClash
       link: https://github.com/VOD-Studio/ArkClash/releases
       desc: 基于 Mihomo 内核的鸿蒙代理客户端
-      time: 12-17
+      time: 12-20
     - name: Koma
       url: https://github.com/honjow/Koma
       link: https://github.com/honjow/Koma/releases
       desc: 鸿蒙原生多源漫画书架与阅读器
-      time: 12-18
+      time: 12-20
     - name: LibreTV
       url: https://github.com/panhaichen-creator/LibreTV-for-HarmonyOS
       link: https://github.com/panhaichen-creator/LibreTV-for-HarmonyOS/releases
@@ -132,7 +132,7 @@ categories:
       url: https://github.com/Sle2p/AniCh
       link: https://github.com/Sle2p/AniCh/releases
       desc: 多番剧源的在线动漫弹幕应用，支持超分辨率与离线缓存
-      time: 12-16
+      time: 12-19
     - name: AMCL
       url: https://github.com/LZZLHY/amcl
       link: https://github.com/LZZLHY/amcl/releases
@@ -212,7 +212,7 @@ categories:
       url: https://github.com/Edge-Music/Core
       link: https://github.com/Edge-Music/Core/releases
       desc: 可连接多个音乐平台与私有源的音乐播放器
-      time: 03-18
+      time: 12-20
     - name: HOML启动器
       url: https://github.com/xiaobaigroup/HOML
       link: https://github.com/xiaobaigroup/HOML/releases
@@ -262,7 +262,7 @@ categories:
       url: https://github.com/thx853068675-dev/quietstart
       link: https://github.com/thx853068675-dev/quietstart/releases
       desc: 鸿蒙原生页面控件识别工具，自动跳过广告开屏
-      time: 10-23
+      time: 12-19
     - name: Aira
       url: https://github.com/mason173/aira-browser
       link: https://github.com/mason173/aira-browser/releases
@@ -398,7 +398,7 @@ categories:
       url: https://github.com/nimmi114514/chromium-desktop-ohos
       link: https://github.com/nimmi114514/chromium-desktop-ohos/releases
       desc: 鸿蒙平板与电脑上的 Chromium 桌面浏览器
-      time: 12-18
+      time: 12-20
     - name: v2rayH
       url: https://github.com/JuckyLee668/v2rayH
       link: https://github.com/JuckyLee668/v2rayH/releases
@@ -428,7 +428,7 @@ categories:
       url: https://github.com/DreamistW/Homowarden
       link: https://github.com/DreamistW/Homowarden/releases
       desc: 鸿蒙版Bitwarden密码管理器，支持自托管服务器
-      time: 12-14
+      time: 12-20
     - name: NextE
       url: https://github.com/erosTeam/NextE
       link: https://github.com/erosTeam/NextE/releases
