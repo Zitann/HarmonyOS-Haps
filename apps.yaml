@@ -37,7 +37,7 @@ categories:
       url: https://github.com/llnode/hmos-qwitter
       link: https://github.com/llnode/hmos-qwitter/releases
       desc: 鸿蒙版 X 客户端，支持时间线、通知与聊天
-      time: 12-24
+      time: 12-25
     - name: VenHM
       url: https://github.com/CangShui/VenHM
       link: https://github.com/CangShui/VenHM/releases
@@ -177,7 +177,7 @@ categories:
       url: https://github.com/Tlntin/home-cloud-shield
       link: https://github.com/Tlntin/home-cloud-shield/releases
       desc: 鸿蒙本地DNS过滤应用，支持AdGuard风格规则拦截广告
-      time: 12-22
+      time: 12-25
     - name: OHsidian
       url: https://github.com/HanversionOvO/OHSidian
       link: https://github.com/HanversionOvO/OHSidian/releases
@@ -367,7 +367,7 @@ categories:
       url: https://github.com/fhf2022/lvlian-view-hm
       link: https://github.com/fhf2022/lvlian-view-hm/releases
       desc: 绿联 NAS 鸿蒙文件管理器，支持图片浏览与文件传输
-      time: 12-23
+      time: 12-25
     - name: 格异录
       url: https://github.com/Suixin04/Anomicon
       link: https://github.com/Suixin04/Anomicon/releases
@@ -377,7 +377,7 @@ categories:
       url: https://github.com/lindos-ohdev/onionnote
       link: https://github.com/lindos-ohdev/onionnote/releases
       desc: 支持双链的本地 Markdown 知识库。
-      time: 12-22
+      time: 12-24
   鸿蒙手机/平板:
     - name: DS-Bot-HarmonyOS
       url: https://github.com/DingXiaoWu0512/DS-Bot-HarmonyOS
@@ -433,7 +433,7 @@ categories:
       url: https://github.com/erosTeam/NextE
       link: https://github.com/erosTeam/NextE/releases
       desc: 鸿蒙原生E-Hentai/ExHentai客户端，支持画廊浏览与下载
-      time: 12-10
+      time: 12-24
     - name: Kelivo
       url: https://github.com/Chevey339/kelivo
       link: https://github.com/Chevey339/kelivo/releases
@@ -618,7 +618,7 @@ categories:
       url: https://github.com/zuoshuo3/onedm-harmonyos
       link: https://github.com/zuoshuo3/onedm-harmonyos/releases
       desc: 支持多线程和 HLS 的原生下载管理器。
-      time: 12-22
+      time: 12-25
     - name: 小米手环密钥提取器
       url: https://github.com/QFBMY/MIbandkey-HMOS-Lite
       link: https://github.com/QFBMY/MIbandkey-HMOS-Lite/releases
