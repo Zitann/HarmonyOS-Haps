@@ -37,7 +37,7 @@ categories:
       url: https://github.com/llnode/hmos-qwitter
       link: https://github.com/llnode/hmos-qwitter/releases
       desc: 鸿蒙版 X 客户端，支持时间线、通知与聊天
-      time: 12-25
+      time: 12-27
     - name: VenHM
       url: https://github.com/CangShui/VenHM
       link: https://github.com/CangShui/VenHM/releases
@@ -102,7 +102,7 @@ categories:
       url: https://github.com/zhuoyi233/zhihu-plus-plus-HMOS
       link: https://github.com/zhuoyi233/zhihu-plus-plus-HMOS/releases
       desc: 知乎++ 鸿蒙原生版，注重隐私与去广告的知乎客户端
-      time: 12-20
+      time: 12-27
     - name: Melotopia
       url: https://github.com/Chenlvin/Melotopia-HMOS
       link: https://github.com/Chenlvin/Melotopia-HMOS/releases
@@ -312,7 +312,7 @@ categories:
       url: https://github.com/LovelyFlash/JMComic-HarmonyOS
       link: https://github.com/LovelyFlash/JMComic-HarmonyOS/releases
       desc: 漫画阅读工具（作者：LovelyFlash）
-      time: 11-27
+      time: 12-26
     - name: Anx Reader
       url: https://github.com/anxcye/anx-reader
       link: https://github.com/anxcye/anx-reader/releases
@@ -398,7 +398,7 @@ categories:
       url: https://github.com/nimmi114514/chromium-desktop-ohos
       link: https://github.com/nimmi114514/chromium-desktop-ohos/releases
       desc: 鸿蒙平板与电脑上的 Chromium 桌面浏览器
-      time: 12-23
+      time: 12-26
     - name: v2rayH
       url: https://github.com/JuckyLee668/v2rayH
       link: https://github.com/JuckyLee668/v2rayH/releases
@@ -423,7 +423,7 @@ categories:
       url: https://github.com/fe-spark/EcoHub-for-OHOS
       link: https://github.com/fe-spark/EcoHub-for-OHOS/releases
       desc: 自托管影视聚合服务 EcoHub 的鸿蒙客户端，连接自建服务观看影视
-      time: 12-22
+      time: 12-27
     - name: Homowarden
       url: https://github.com/DreamistW/Homowarden
       link: https://github.com/DreamistW/Homowarden/releases
