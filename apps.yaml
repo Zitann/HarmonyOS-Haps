@@ -17,12 +17,12 @@ categories:
       url: https://github.com/chai2shi-spec/pilink
       link: https://github.com/chai2shi-spec/pilink/releases
       desc: 鸿蒙 B 站第三方视频播放器
-      time: 12-27
+      time: 12-29
     - name: NoyACG
       url: https://github.com/Oearawa/NoyACG
       link: https://github.com/Oearawa/NoyACG/releases
       desc: 鸿蒙原生漫画阅读客户端
-      time: 12-25
+      time: 12-28
     - name: PiliPro
       url: https://github.com/Oearawa/PiliPro
       link: https://github.com/Oearawa/PiliPro/releases
@@ -52,7 +52,7 @@ categories:
       url: https://github.com/honjow/Koma
       link: https://github.com/honjow/Koma/releases
       desc: 鸿蒙原生多源漫画书架与阅读器
-      time: 12-24
+      time: 12-28
     - name: LibreTV
       url: https://github.com/panhaichen-creator/LibreTV-for-HarmonyOS
       link: https://github.com/panhaichen-creator/LibreTV-for-HarmonyOS/releases
@@ -82,7 +82,7 @@ categories:
       url: https://github.com/awaLiny2333/LinysBrowser_NEXT
       link: https://github.com/awaLiny2333/LinysBrowser_NEXT/releases
       desc: 一款为鸿蒙NEXT开发的、轻量化的网页浏览器
-      time: 12-20
+      time: 12-28
     - name: PiliPlus
       url: https://github.com/dev4harmony/PiliPlus
       link: https://github.com/dev4harmony/PiliPlus/releases
@@ -102,7 +102,7 @@ categories:
       url: https://github.com/zhuoyi233/zhihu-plus-plus-HMOS
       link: https://github.com/zhuoyi233/zhihu-plus-plus-HMOS/releases
       desc: 知乎++ 鸿蒙原生版，注重隐私与去广告的知乎客户端
-      time: 12-27
+      time: 12-28
     - name: Melotopia
       url: https://github.com/Chenlvin/Melotopia-HMOS
       link: https://github.com/Chenlvin/Melotopia-HMOS/releases
@@ -177,7 +177,7 @@ categories:
       url: https://github.com/Tlntin/home-cloud-shield
       link: https://github.com/Tlntin/home-cloud-shield/releases
       desc: 鸿蒙本地DNS过滤应用，支持AdGuard风格规则拦截广告
-      time: 12-25
+      time: 12-29
     - name: OHsidian
       url: https://github.com/HanversionOvO/OHSidian
       link: https://github.com/HanversionOvO/OHSidian/releases
@@ -327,7 +327,7 @@ categories:
       url: https://github.com/muleos/VHome-release
       link: https://github.com/muleos/VHome-release/releases
       desc: 许嵩粉丝社区应用鸿蒙版，支持动态、音乐与互动
-      time: 10-12
+      time: 12-28
     - name: 收藏
       url: https://github.com/muleos/collection_ohos
       link: https://github.com/muleos/collection_ohos/releases
@@ -377,7 +377,7 @@ categories:
       url: https://github.com/lindos-ohdev/onionnote
       link: https://github.com/lindos-ohdev/onionnote/releases
       desc: 支持双链的本地 Markdown 知识库。
-      time: 12-26
+      time: 12-28
   鸿蒙手机/平板:
     - name: DS-Bot-HarmonyOS
       url: https://github.com/DingXiaoWu0512/DS-Bot-HarmonyOS
@@ -408,7 +408,7 @@ categories:
       url: https://github.com/xiaoli8571/Nexus-VPN-HarmonyOS
       link: https://github.com/xiaoli8571/Nexus-VPN-HarmonyOS/releases
       desc: 鸿蒙原生代理客户端，Mihomo 内核进程内嵌 TUN
-      time: 12-21
+      time: 12-29
     - name: 聚映
       url: https://github.com/yabi-zzh/livify-ohos
       link: https://github.com/yabi-zzh/livify-ohos/releases
@@ -483,7 +483,7 @@ categories:
       url: https://github.com/LambdaYH/ScrcpyForHarmonyOS
       link: https://github.com/LambdaYH/ScrcpyForHarmonyOS/releases
       desc: 鸿蒙scrcpy客户端，无线连接远程控制Android设备
-      time: 12-10
+      time: 12-29
     - name: Hey
       url: https://github.com/popsiclelmlm/Hey
       link: https://github.com/xiaoli8571/Hey/releases
