@@ -12,7 +12,7 @@ categories:
       url: https://github.com/chai2shi-spec/BiliMusic
       link: https://github.com/chai2shi-spec/BiliMusic/releases
       desc: 鸿蒙 B 站第三方音乐播放器
-      time: 12-09
+      time: 12-30
     - name: Pilink
       url: https://github.com/chai2shi-spec/pilink
       link: https://github.com/chai2shi-spec/pilink/releases
@@ -37,7 +37,7 @@ categories:
       url: https://github.com/llnode/hmos-qwitter
       link: https://github.com/llnode/hmos-qwitter/releases
       desc: 鸿蒙版 X 客户端，支持时间线、通知与聊天
-      time: 12-27
+      time: 12-30
     - name: VenHM
       url: https://github.com/CangShui/VenHM
       link: https://github.com/CangShui/VenHM/releases
@@ -157,7 +157,7 @@ categories:
       url: https://github.com/YuanChu-Tec/JMComic-HarmonyOS
       link: https://github.com/YuanChu-Tec/JMComic-HarmonyOS/releases
       desc: 漫画阅读工具（作者：YuanChu-Tec）
-      time: 12-26
+      time: 12-30
     - name: Wpixelgram
       url: https://github.com/1055235342/Wpixelgram-for-HarmonyOS
       link: https://github.com/1055235342/Wpixelgram-for-HarmonyOS/releases
@@ -267,7 +267,7 @@ categories:
       url: https://github.com/mason173/aira-browser
       link: https://github.com/mason173/aira-browser/releases
       desc: 开源的鸿蒙 NEXT 浏览器
-      time: 12-24
+      time: 12-30
     - name: Harmony X
       url: https://github.com/haohaoai0/HarmonyX
       link: https://github.com/haohaoai0/HarmonyX/releases
@@ -347,7 +347,7 @@ categories:
       url: https://github.com/htoay/Bettbox
       link: https://github.com/htoay/Bettbox/releases
       desc: 基于 Mihomo 的鸿蒙代理客户端，支持 VPN 与后台保活
-      time: 12-21
+      time: 12-30
     - name: Obsidian
       url: https://gitcode.com/handwer/ObsidianHM
       link: https://gitcode.com/handwer/ObsidianHM/releases
@@ -377,7 +377,7 @@ categories:
       url: https://github.com/lindos-ohdev/onionnote
       link: https://github.com/lindos-ohdev/onionnote/releases
       desc: 支持双链的本地 Markdown 知识库。
-      time: 12-28
+      time: 12-30
   鸿蒙手机/平板:
     - name: DS-Bot-HarmonyOS
       url: https://github.com/DingXiaoWu0512/DS-Bot-HarmonyOS
@@ -403,7 +403,7 @@ categories:
       url: https://github.com/JuckyLee668/v2rayH
       link: https://github.com/JuckyLee668/v2rayH/releases
       desc: 鸿蒙原生代理客户端，支持 Xray 与 Mihomo 内核
-      time: 12-21
+      time: 12-30
     - name: Nexus
       url: https://github.com/xiaoli8571/Nexus-VPN-HarmonyOS
       link: https://github.com/xiaoli8571/Nexus-VPN-HarmonyOS/releases
