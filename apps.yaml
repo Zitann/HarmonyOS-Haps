@@ -17,7 +17,7 @@ categories:
       url: https://github.com/chai2shi-spec/pilink
       link: https://github.com/chai2shi-spec/pilink/releases
       desc: 鸿蒙 B 站第三方视频播放器
-      time: 2026-12-29
+      time: 01-01
     - name: NoyACG
       url: https://github.com/Oearawa/NoyACG
       link: https://github.com/Oearawa/NoyACG/releases
@@ -27,7 +27,7 @@ categories:
       url: https://github.com/Oearawa/PiliPro
       link: https://github.com/Oearawa/PiliPro/releases
       desc: 基于 PiliPlus 的鸿蒙 B 站客户端
-      time: 2026-12-06
+      time: 01-01
     - name: TikToh
       url: https://github.com/DUDUXXR2/tiktoh
       link: https://github.com/DUDUXXR2/tiktoh/releases
